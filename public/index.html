@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚨 LAWN AND ORDER 🚨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;600;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="menu" class="screen">
+        <div class="menu-container">
+            <div class="menu-layout">
+                <nav class="menu-sidebar">
+                    <button type="button" class="menu-tab-button active" data-menu-tab="home">home</button>
+                    <button type="button" class="menu-tab-button" data-menu-tab="level">level</button>
+                    <button type="button" class="menu-tab-button" data-menu-tab="mowers">mowers</button>
+                    <button type="button" class="menu-tab-button" data-menu-tab="shop">shop</button>
+                </nav>
+                <div class="menu-panels">
+                    <section class="menu-panel active" data-menu-panel="home">
+                        <div class="economy-banner">
+                            <span class="coin-icon">🪙</span>
+                            <span class="coin-balance" data-coin-balance>0</span>
+                            <span class="coin-label">coins</span>
+                        </div>
+                        <div class="game-logo">
+                            <div class="logo-badge">
+                                <span class="badge-icon">⚖️</span>
+                                <div class="badge-ring"></div>
+                                <div class="badge-pulse"></div>
+                            </div>
+                            <h1 class="game-title">
+                                <span class="title-word">LAWN</span>
+                                <span class="title-and">AND</span>
+                                <span class="title-word">ORDER</span>
+                            </h1>
+                            <p class="game-tagline">
+                                <span class="tagline-icon">🚨</span>
+                                Justice for Your Lawn
+                                <span class="tagline-icon">🚨</span>
+                            </p>
+                        </div>
+                        <div class="menu-content">
+                            <input type="text" id="playerName" placeholder="Enter your name" maxlength="20" class="player-input">
+                            <button id="playBtn" class="play-button">
+                                <div class="btn-bg"></div>
+                                <div class="btn-lightning left"></div>
+                                <div class="btn-lightning right"></div>
+                                <span class="btn-glow"></span>
+                                <span class="btn-text">
+                                    <span class="btn-icon">🚜</span>
+                                    SERVE JUSTICE
+                                    <span class="btn-icon">⚡</span>
+                                </span>
+                                <div class="btn-particles">
+                                    <span></span><span></span><span></span>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="instructions">
+                            <div class="instructions-header">
+                                <span class="header-icon">🎮</span>
+                                <h3>HOW TO PLAY</h3>
+                                <span class="header-icon">🎯</span>
+                            </div>
+                            <div class="control-grid">
+                                <div class="control-card">
+                                    <div class="control-icon">⌨️</div>
+                                    <div class="control-text">WASD or Arrow Keys</div>
+                                </div>
+                                <div class="control-card">
+                                    <div class="control-icon">🌿</div>
+                                    <div class="control-text">Mow Green Areas</div>
+                                </div>
+                                <div class="control-card">
+                                    <div class="control-icon">💯</div>
+                                    <div class="control-text">Score Points</div>
+                                </div>
+                                <div class="control-card">
+                                    <div class="control-icon">⏱️</div>
+                                    <div class="control-text">60 Seconds</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="menu-panel" data-menu-panel="level">
+                        <button type="button" class="menu-back-button" data-go-home>← home</button>
+                        <div class="level-display">
+                            <div class="level-badge">
+                                <span class="level-icon">⚡</span>
+                                LEVEL <span id="playerLevel" class="level-number">1</span>
+                                <span class="level-sparkle">✨</span>
+                            </div>
+                            <div class="xp-bar-container">
+                                <div class="xp-bar" id="xpBar"></div>
+                                <div class="xp-text" id="xpText">0 / 100 XP</div>
+                            </div>
+                            <div class="level-coins">
+                                <span class="coin-icon">🪙</span>
+                                <span class="coin-balance" data-coin-balance>0</span>
+                                <span class="coin-label">coins</span>
+                            </div>
+                        </div>
+                        <div class="level-details">
+                            <div class="panel-section">
+                                <div class="panel-label">current level</div>
+                                <div class="panel-value" id="panelLevelValue">1</div>
+                            </div>
+                            <div class="panel-section">
+                                <div class="panel-label">current world</div>
+                                <div class="panel-world-name" id="panelWorldName">Evergreen Commons</div>
+                                <div class="panel-world-desc" id="panelWorldDesc">Sunrise suburb greens maintained to perfection.</div>
+                            </div>
+                            <div class="panel-section">
+                                <div class="panel-label">xp progress</div>
+                                <div class="panel-progress-bar">
+                                    <div class="panel-progress-fill" id="panelXpBar"></div>
+                                </div>
+                                <div class="panel-progress-text" id="panelXpText">0 / 100 XP</div>
+                                <div class="panel-next" id="panelNextUnlock">Unlock Twilight Grove at Level 2</div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="menu-panel" data-menu-panel="mowers">
+                        <button type="button" class="menu-back-button" data-go-home>← home</button>
+                        <div class="panel-empty">Mower loadouts coming soon.</div>
+                    </section>
+                    <section class="menu-panel" data-menu-panel="shop">
+                        <button type="button" class="menu-back-button" data-go-home>← home</button>
+                        <header class="shop-header">
+                            <div class="shop-title">Pro Shop</div>
+                            <div class="shop-balance">
+                                <span class="coin-icon">🪙</span>
+                                <span class="coin-balance" data-coin-balance>0</span>
+                                <span class="coin-label">coins</span>
+                            </div>
+                        </header>
+                        <div class="shop-grid" id="shopGrid"></div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="queue" class="screen" style="display: none;">
+        <div class="queue-container">
+            <div class="queue-animation">
+                <div class="radar">
+                    <div class="radar-sweep"></div>
+                    <div class="radar-dot dot-1"></div>
+                    <div class="radar-dot dot-2"></div>
+                    <div class="radar-dot dot-3"></div>
+                </div>
+            </div>
+            <h2 class="queue-title">🔍 SCANNING FOR OPPONENTS 🔍</h2>
+            <div class="loader">
+                <div class="loader-blade"></div>
+                <div class="loader-blade"></div>
+                <div class="loader-blade"></div>
+            </div>
+            <p id="queueStatus" class="queue-status">Finding worthy competitors...</p>
+            <button id="cancelBtn" class="cancel-button">
+                <span class="cancel-icon">❌</span>
+                ABORT MISSION
+            </button>
+        </div>
+    </div>
+
+    <div id="countdown" class="screen" style="display: none;">
+        <div class="countdown-container">
+            <div class="countdown-bg-animation">
+                <div class="countdown-ring ring-1"></div>
+                <div class="countdown-ring ring-2"></div>
+                <div class="countdown-ring ring-3"></div>
+            </div>
+            <h2 class="countdown-title">
+                <span class="ready-icon">🚀</span>
+                GET READY!
+                <span class="ready-icon">🚀</span>
+            </h2>
+            <div id="countdownNumber" class="countdown-number">10</div>
+            <div class="countdown-message">
+                <span class="message-pulse">⚡</span>
+                PREPARE YOUR MOWER
+                <span class="message-pulse">⚡</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="game" class="screen" style="display: none;">
+        <div id="gameUI">
+            <div class="top-bar">
+                <div class="timer-container">
+                    <span class="timer">⏰ <span id="gameTimer">60</span>s</span>
+                </div>
+                <div class="placement-banner" id="placementBanner">1st PLACE</div>
+                <div class="score-container">
+                    <div class="current-position" id="currentPosition">Position: 1st</div>
+                    <div class="score">Score: <span id="playerScore">0</span></div>
+                </div>
+            </div>
+            <div id="leaderboard" class="leaderboard">
+                <div class="leaderboard-header">
+                    <span class="leaderboard-icon">👑</span>
+                    <h3>LEADERBOARD</h3>
+                    <span class="leaderboard-icon">👑</span>
+                </div>
+                <div id="scoreList" class="score-list"></div>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div id="gameOver" class="screen" style="display: none;">
+        <div class="gameover-container">
+            <div class="gameover-effects">
+                <div class="firework fw-1"></div>
+                <div class="firework fw-2"></div>
+                <div class="firework fw-3"></div>
+            </div>
+            <h2 class="gameover-title">
+                <span class="title-icon">🏁</span>
+                GAME OVER
+                <span class="title-icon">🏁</span>
+            </h2>
+            <div id="finalScores"></div>
+            <!-- XP Progress Display -->
+            <div class="xp-progress-container">
+                <div class="xp-result" id="xpResult">
+                    <span class="xp-change" id="xpChange">+0 XP</span>
+                    <span class="coin-change" id="coinChange">+0 coins</span>
+                    <span class="result-text" id="resultText">Victory!</span>
+                </div>
+                <div class="level-progress">
+                    <div class="current-level">Level <span id="currentLevel">1</span></div>
+                    <div class="xp-bar-container large">
+                        <div class="xp-bar animated" id="xpBarEnd"></div>
+                        <div class="xp-text" id="xpTextEnd">0 / 100 XP</div>
+                    </div>
+                    <div class="next-level">Level <span id="nextLevel">2</span></div>
+                </div>
+                <div class="level-up-notification" id="levelUpNotification" style="display: none;">
+                    🎉 LEVEL UP! 🎉
+                    <div class="new-level">You are now Level <span id="newLevelText">2</span>!</div>
+                </div>
+            </div>
+            <button id="playAgainBtn" class="play-again-button">
+                <div class="again-bg"></div>
+                <span class="again-icon">🔄</span>
+                <span class="again-text">PLAY AGAIN</span>
+                <span class="again-icon">⚡</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
